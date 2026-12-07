@@ -1,0 +1,11 @@
+project: savantenvs/clay
+target: fuzz-tree
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_tree
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-tree/testsuite

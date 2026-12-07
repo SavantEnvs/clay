@@ -1,0 +1,3 @@
+# Build outputs of mayhem/build.sh (fuzz targets, test runner, objects). Ignored so that
+# `git clean -ffdX` removes them before every graded rebuild.
+/out/
